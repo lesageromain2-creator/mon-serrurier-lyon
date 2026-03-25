@@ -3,6 +3,7 @@ import { Barlow, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import LyonConfianceSection from "@/components/LyonConfianceSection";
 
 const fontHeading = Barlow({
   weight: ["400", "500", "600", "700"],
@@ -24,7 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fr" className={`${fontHeading.variable} ${fontBody.variable}`}>
       <body className="antialiased bg-accent text-gray-800 min-h-screen flex flex-col">
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 flex flex-col">
+          {children}
+          <LyonConfianceSection />
+        </main>
         <Footer />
       </body>
     </html>
