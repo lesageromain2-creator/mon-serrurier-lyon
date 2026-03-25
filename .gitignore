@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Env (ne jamais committer les secrets)
+.env
+.env*.local
+
+# Debug / OS
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
